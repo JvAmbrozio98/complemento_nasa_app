@@ -1,0 +1,7 @@
+[theme]
+base = "dark"
+primaryColor = "#0B3D91"          # Azul NASA
+backgroundColor = "#000000"       # Preto total
+secondaryBackgroundColor = "#0A0A0A" # Leve contraste nos painéis
+textColor = "#fcf7f7ff"             # Branco azulado
+font = "sans serif"
