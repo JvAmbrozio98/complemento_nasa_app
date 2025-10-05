@@ -2,34 +2,95 @@ import streamlit as st
 
 st.set_page_config(layout='centered')
 
-st.header("Nasa Space Apps Challenge 🚀 ")
+st.header("NASA Space Apps Challenge 🚀 Botucatu-SP 1st edition")
 
-st.subheader("Conhecendo o evento")
+st.subheader("About the Event")
 
-st.write('O NASA Space Apps Challenge é o maior hackathon do mundo, onde equipes colaboram para desenvolver soluções para desafios globais usando dados abertos da NASA e de agências parceiras, cobrindo temas como ciência da Terra e do espaço, tecnologia, e inovação. O evento, que ocorre anualmente, é aberto a todas as idades e níveis de experiência, e o maior objetivo é conectar pessoas para criar soluções para problemas reais e fomentar a inovação de forma gratuita e colaborativa.')
+st.write(
+    "The NASA Space Apps Challenge is the world’s largest hackathon, bringing together innovators from across the globe to create solutions for real-world challenges using open data from NASA and its partner agencies. "
+    "The event explores areas such as Earth and space science, technology, and innovation. Held annually, it welcomes participants of all ages and skill levels — uniting people through collaboration, creativity, and science."
+)
 
-st.subheader("Quem somos")
+st.subheader("Who We Are")
 
-st.write('Somos a Ferroada Espacial, equipe multidisciplinar, apaixonada por inovação e movida pelo propósito de resolver desafios do mundo real. Nossa missão é transformar os complexos e poderosos dados da NASA em soluções acessíveis, impactantes e, acima de tudo, humanas. Nossos interesses se encontram na intersecção entre sustentabilidade, agricultura, ciência de dados, educação e o desenvolvimento de jogos (gamification) como ferramenta para a mudança. Acreditamos que a melhor forma de conscientizar sobre um problema é permitir que as pessoas o vivenciem de forma interativa. Nossas competências: Design e Experiência do Usuário (UX/UI), Programação e T.I., Análise de Dados, Visão Estratégica e Empreendedorismo, Criatividade e Resiliência. Nossa maior força é a "força de vontade" e a paixão que nos movem para transformar uma ideia ambiciosa em um resultado concreto.')
+st.write(
+    "We are *Ferroada Espacial* — a multidisciplinary team passionate about innovation and driven by the mission to solve real-world challenges. "
+    "Our purpose is to transform NASA’s complex datasets into accessible, impactful, and — above all — human-centered solutions. "
+    "Our work connects sustainability, agriculture, data science, education, and game development. "
+    "We believe that the best way to raise environmental awareness is by letting people experience it interactively. "
+    "Our team combines expertise in UX/UI Design, Programming, Data Analysis, Strategic Thinking, Entrepreneurship, and Creativity. "
+    "Above all, our greatest strength is our *determination* and passion to turn ambitious ideas into tangible impact."
+)
 
-st.subheader('About the Challenge')
+st.subheader("About the Challenge")
 
-st.write('The agriculture community faces the challenge of integrating technology and data to enhance sustainable farming practices. Simulating key farming activities like fertilizing, irrigating, and livestock management using real-world NASA satellite imagery and climate data can enable better understanding of the impacts of these variables on crop production. Your challenge is to create an engaging educational game that effectively utilizes NASA’s open data sets to simulate farming scenarios and enables players to learn how this data can inform innovative, sustainable, agricultural methods. (Earth Science Division)')
+st.write(
+    "The agricultural community faces the challenge of integrating technology and data to enhance sustainable farming. "
+    "By simulating key agricultural activities — such as irrigation, fertilization, and pollination — using NASA’s satellite data, "
+    "we can deepen understanding of how environmental conditions affect productivity. "
+    "Our challenge was to design an interactive educational game that uses real NASA datasets to simulate environmental changes and teach players how data supports sustainability. *(Earth Science Division)*"
+)
 
-st.subheader("Oque fizemos")
+st.subheader("What We Built")
 
-st.write("Durante o desenvolvimento do projeto, buscamos criar uma experiência que unisse educação, ciência e tecnologia de forma envolvente. Para isso, estruturamos o trabalho em três partes principais que se complementam e tornam o jogo mais realista e interativo. Primeiro, desenvolvemos um aplicativo para coleta e processamento de dados de satélite da NASA. Essa ferramenta permite extrair informações ambientais como temperatura, umidade do solo, vegetação e condições climáticas, dados fundamentais para simular de maneira fiel o ambiente em que as colmeias se encontram. Assim, o comportamento do jogo se baseia em dados reais, aproximando os jogadores da realidade das práticas agrícolas e apícolas. Em seguida, criamos uma tela de métricas e monitoramento, responsável por exibir indicadores de desempenho tanto do jogador quanto das condições do ambiente. Nessa interface, é possível visualizar a produtividade das colmeias, os níveis de mel, a variação climática e outros fatores que influenciam diretamente no sucesso das decisões tomadas durante o jogo. Essa etapa tem como objetivo estimular a análise e a tomada de decisão baseada em dados, reforçando o aspecto educativo da aplicação. Por fim, desenvolvemos o jogo propriamente dito, uma simulação interativa em que o jogador precisa gerenciar suas colmeias, decidir quando e onde movê-las, e adaptar suas estratégias conforme as mudanças de estação e os dados ambientais. A dinâmica combina entretenimento e aprendizado, permitindo compreender como a análise de dados e a observação das condições naturais podem contribuir para uma apicultura mais sustentável e eficiente. Com essa integração entre dados da NASA, análise visual e mecânica de jogo, o projeto se tornou uma ferramenta inovadora que demonstra, de forma lúdica e acessível, o poder dos dados espaciais no apoio à agricultura e à preservação ambiental.  ")
+st.image("game_print.png")
 
-st.subheader("Nossos Links:")
+st.write(
+    "We developed **EcoBee**, an educational simulation game that combines environmental science, data analysis, and gameplay. "
+    "The project is structured in three connected parts: a satellite data app, a monitoring dashboard, and the interactive game itself. "
+    "The data app collects NASA satellite information — including vegetation, temperature, and soil moisture — which directly influences the conditions inside the game. "
+    "The dashboard visualizes metrics about player performance and environmental behavior. "
+    "Finally, the game lets players take the role of beekeepers managing hives, making strategic moves, and adapting to seasonal changes — all based on real NASA data."
+)
 
-with st.expander(label="Nosso aplicativo de medição"):
-    st.image("geopoints.png")
-    st.write("O SpacePoints é um projeto que une dados reais de satélite da NASA com mecânicas de simulação para criar uma experiência educativa e interativa voltada à apicultura sustentável. ")
-    st.link_button("Confira","https://spacepoints-dqjtckngx9yoti6k7appukb.streamlit.app/")
+st.subheader("Our Links")
 
-with st.expander(label="Nosso jogo"):
-    st.image("geopoints.png")
-    st.write(" O **SpacePoints** é um jogo educativo onde o jogador gerencia colmeias e decide onde movê-las para produzir mais mel. As condições do ambiente mudam conforme as estações, e os dados de satélite da NASA influenciam o clima e a vegetação, tornando a simulação mais realista e divertida.")
-with st.expander(label="Nossa dash com métricas do jogo"):
-    st.image("dashboards.png")
-    st.write(" A dashboard do SpacePoints mostra de forma clara o desempenho do jogador no jogo. Ela apresenta a média de ecopoints, moedas, tempo e número de partidas, além de gráficos que mostram a evolução dos resultados ao longo do tempo. Também exibe quais culturas foram mais escolhidas, como os recursos foram gastos e o tipo de vitória mais comum. Tudo isso ajuda o jogador a entender seu progresso e o impacto de suas decisões nas colmeias e no ambiente. ")
+# --- GAME SECTION ---
+with st.expander(label="🎮 Our Game"):
+    with st.container():
+        col1, col2 = st.columns(2)
+        with col1:
+            st.image("game_print.png", caption="Main EcoBee game board showing hives across diverse landscapes.")
+        with col2:
+            st.image("winning_screen.png", caption="Winning screen displaying final eco-points and honey totals.")
+
+        col3, col4 = st.columns(2)
+        with col3:
+            st.image("card.png", caption="Example of in-game bonus cards that improve hive performance.")
+        with col4:
+            st.image("market.png", caption="Marketplace where players spend coins to purchase upgrades and items.")
+
+    st.write(
+        "**EcoBee** is a strategic simulation game where players act as beekeepers managing hives across different terrains. "
+        "Each round represents a season with unique climate conditions derived from NASA satellite data. "
+        "Players earn honey and eco-points based on crop type, vegetation, and weather — making every decision matter. "
+        "The images above show core gameplay moments: hive placement, victory screen, bonus cards, and the in-game market."
+    )
+
+# --- VIDEO SECTION ---
+with st.expander(label="🎥 Our Video Presentation"):
+    st.video("https://www.youtube.com/watch?v=wza9-Bva2b0&t=39s")
+    st.write(
+        "Our presentation video showcases how **EcoBee** transforms NASA satellite data into an engaging educational experience. "
+        "It demonstrates gameplay progression, seasonal changes, and how environmental variables impact hive performance and honey yield."
+    )
+
+# --- MEASUREMENT APP SECTION ---
+with st.expander(label="🛰️ Our Measurement App"):
+    st.image("geopoints.png", caption="Satellite data interface used to collect environmental variables for the game.")
+    st.write(
+        "The **EcoBee Data App** collects and visualizes real satellite information from NASA sources such as MODIS and SMAP. "
+        "Users can select a location and time period to access data on vegetation index (NDVI), temperature, and soil moisture. "
+        "These parameters are integrated directly into the game to create realistic environmental conditions and gameplay variability."
+    )
+    st.link_button("🌍 Try the app", "https://spacepoints-dqjtckngx9yoti6k7appukb.streamlit.app/")
+
+# --- DASHBOARD SECTION ---
+with st.expander(label="📊 Our Game Metrics Dashboard"):
+    st.image("dashboards.png", caption="EcoBee dashboard showing player statistics and performance analytics.")
+    st.write(
+        "The **EcoBee Dashboard** compiles and visualizes gameplay data to track player progress and learning outcomes. "
+        "It shows averages of eco-points, honey collected, number of rounds played, and performance trends over time. "
+        "It also highlights which crops and environments led to better results, helping players understand how real environmental data shapes sustainable decisions. "
+        "The image above shows an overview of player analytics and insights derived from game sessions."
+    )
